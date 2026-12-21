@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Нотатки | DevNotes</title>
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <h1>Мої нотатки</h1>
+    <a href="/">На головну</a>
+    <form method="GET" action="/notes">
+        <input type="text" name="search" placeholder="Пошук..." value="{{search}}">
+        <button type="submit">Знайти</button>
+    </form>
+    <ul class="notes">
+        {{notes}}
+    </ul>
+</body>
+</html>

@@ -1,0 +1,14 @@
+[
+  {
+    "id": 1,
+    "title": "Вивчити Node.js",
+    "content": "Пройти модулі, fs, http та Express.",
+    "createdAt": "2026-12-21T10:00:00.000Z"
+  },
+  {
+    "id": 2,
+    "title": "Освоїти GitHub",
+    "content": "Гілки, pull request, merge.",
+    "createdAt": "2026-12-21T11:00:00.000Z"
+  }
+]
